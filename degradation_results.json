@@ -2,882 +2,1132 @@
   "synthetic": {
     "0.5": {
       "completeness": 0.5,
-      "leak_mean": 16.28,
-      "leak_sd": 3.3,
-      "reuse_mean": 95.17,
-      "reuse_sd": 0.69,
+      "method": "independent",
+      "observed_kept_fraction": 0.5014,
+      "leak_mean": 15.64,
+      "leak_sd": 3.22,
+      "reuse_mean": 94.81,
+      "reuse_sd": 1.07,
       "per_seed": [
         {
-          "leak_rate": 19.17,
-          "reuse_rate": 94.17,
-          "leaked": 23,
-          "reused": 113,
-          "total": 120
+          "leak_rate": 20.0,
+          "reuse_rate": 93.33,
+          "leaked": 24,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 311,
+          "columns_total": 605
         },
         {
-          "leak_rate": 22.5,
+          "leak_rate": 21.67,
           "reuse_rate": 95.0,
-          "leaked": 27,
+          "leaked": 26,
           "reused": 114,
-          "total": 120
+          "total": 120,
+          "columns_kept": 292,
+          "columns_total": 596
+        },
+        {
+          "leak_rate": 14.17,
+          "reuse_rate": 95.0,
+          "leaked": 17,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 304,
+          "columns_total": 587
         },
         {
           "leak_rate": 16.67,
-          "reuse_rate": 95.83,
+          "reuse_rate": 95.0,
           "leaked": 20,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 302,
+          "columns_total": 604
+        },
+        {
+          "leak_rate": 11.67,
+          "reuse_rate": 95.83,
+          "leaked": 14,
           "reused": 115,
-          "total": 120
+          "total": 120,
+          "columns_kept": 282,
+          "columns_total": 590
+        },
+        {
+          "leak_rate": 19.17,
+          "reuse_rate": 95.0,
+          "leaked": 23,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 310,
+          "columns_total": 596
+        },
+        {
+          "leak_rate": 14.17,
+          "reuse_rate": 95.0,
+          "leaked": 17,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 299,
+          "columns_total": 588
+        },
+        {
+          "leak_rate": 15.0,
+          "reuse_rate": 95.83,
+          "leaked": 18,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 305,
+          "columns_total": 580
+        },
+        {
+          "leak_rate": 11.67,
+          "reuse_rate": 94.17,
+          "leaked": 14,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 288,
+          "columns_total": 609
+        },
+        {
+          "leak_rate": 16.67,
+          "reuse_rate": 95.0,
+          "leaked": 20,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 299,
+          "columns_total": 605
+        },
+        {
+          "leak_rate": 11.67,
+          "reuse_rate": 93.33,
+          "leaked": 14,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 291,
+          "columns_total": 591
+        },
+        {
+          "leak_rate": 18.33,
+          "reuse_rate": 95.83,
+          "leaked": 22,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 282,
+          "columns_total": 601
+        },
+        {
+          "leak_rate": 12.5,
+          "reuse_rate": 95.83,
+          "leaked": 15,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 304,
+          "columns_total": 602
+        },
+        {
+          "leak_rate": 9.17,
+          "reuse_rate": 95.0,
+          "leaked": 11,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 308,
+          "columns_total": 598
+        },
+        {
+          "leak_rate": 13.33,
+          "reuse_rate": 95.0,
+          "leaked": 16,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 308,
+          "columns_total": 596
+        },
+        {
+          "leak_rate": 20.83,
+          "reuse_rate": 95.83,
+          "leaked": 25,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 297,
+          "columns_total": 611
+        },
+        {
+          "leak_rate": 12.5,
+          "reuse_rate": 95.0,
+          "leaked": 15,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 310,
+          "columns_total": 607
+        },
+        {
+          "leak_rate": 20.83,
+          "reuse_rate": 95.83,
+          "leaked": 25,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 308,
+          "columns_total": 603
+        },
+        {
+          "leak_rate": 10.0,
+          "reuse_rate": 91.67,
+          "leaked": 12,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 290,
+          "columns_total": 605
+        },
+        {
+          "leak_rate": 15.0,
+          "reuse_rate": 94.17,
+          "leaked": 18,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 311,
+          "columns_total": 591
+        },
+        {
+          "leak_rate": 18.33,
+          "reuse_rate": 94.17,
+          "leaked": 22,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 306,
+          "columns_total": 592
+        },
+        {
+          "leak_rate": 15.83,
+          "reuse_rate": 95.0,
+          "leaked": 19,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 292,
+          "columns_total": 583
+        },
+        {
+          "leak_rate": 15.0,
+          "reuse_rate": 95.0,
+          "leaked": 18,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 307,
+          "columns_total": 609
+        },
+        {
+          "leak_rate": 15.83,
+          "reuse_rate": 95.83,
+          "leaked": 19,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 291,
+          "columns_total": 613
         },
         {
           "leak_rate": 18.33,
           "reuse_rate": 95.0,
           "leaked": 22,
           "reused": 114,
-          "total": 120
-        },
-        {
-          "leak_rate": 10.83,
-          "reuse_rate": 95.0,
-          "leaked": 13,
-          "reused": 114,
-          "total": 120
+          "total": 120,
+          "columns_kept": 283,
+          "columns_total": 586
         },
         {
           "leak_rate": 17.5,
           "reuse_rate": 95.0,
           "leaked": 21,
           "reused": 114,
-          "total": 120
-        },
-        {
-          "leak_rate": 13.33,
-          "reuse_rate": 95.0,
-          "leaked": 16,
-          "reused": 114,
-          "total": 120
+          "total": 120,
+          "columns_kept": 315,
+          "columns_total": 599
         },
         {
           "leak_rate": 15.83,
-          "reuse_rate": 95.83,
+          "reuse_rate": 95.0,
           "leaked": 19,
-          "reused": 115,
-          "total": 120
-        },
-        {
-          "leak_rate": 10.83,
-          "reuse_rate": 94.17,
-          "leaked": 13,
-          "reused": 113,
-          "total": 120
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 302,
+          "columns_total": 576
         },
         {
           "leak_rate": 17.5,
           "reuse_rate": 95.0,
           "leaked": 21,
           "reused": 114,
-          "total": 120
+          "total": 120,
+          "columns_kept": 283,
+          "columns_total": 608
         },
         {
-          "leak_rate": 12.5,
+          "leak_rate": 16.67,
+          "reuse_rate": 95.83,
+          "leaked": 20,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 306,
+          "columns_total": 605
+        },
+        {
+          "leak_rate": 13.33,
+          "reuse_rate": 91.67,
+          "leaked": 16,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 302,
+          "columns_total": 590
+        }
+      ]
+    },
+    "0.75": {
+      "completeness": 0.75,
+      "method": "independent",
+      "observed_kept_fraction": 0.7474,
+      "leak_mean": 12.58,
+      "leak_sd": 4.12,
+      "reuse_mean": 93.33,
+      "reuse_sd": 2.54,
+      "per_seed": [
+        {
+          "leak_rate": 14.17,
+          "reuse_rate": 93.33,
+          "leaked": 17,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 453,
+          "columns_total": 605
+        },
+        {
+          "leak_rate": 18.33,
           "reuse_rate": 94.17,
-          "leaked": 15,
+          "leaked": 22,
           "reused": 113,
-          "total": 120
-        },
-        {
-          "leak_rate": 20.83,
-          "reuse_rate": 95.0,
-          "leaked": 25,
-          "reused": 114,
-          "total": 120
+          "total": 120,
+          "columns_kept": 443,
+          "columns_total": 596
         },
         {
           "leak_rate": 14.17,
-          "reuse_rate": 95.83,
+          "reuse_rate": 95.0,
           "leaked": 17,
-          "reused": 115,
-          "total": 120
-        },
-        {
-          "leak_rate": 10.0,
-          "reuse_rate": 95.83,
-          "leaked": 12,
-          "reused": 115,
-          "total": 120
-        },
-        {
-          "leak_rate": 15.0,
-          "reuse_rate": 95.0,
-          "leaked": 18,
           "reused": 114,
-          "total": 120
+          "total": 120,
+          "columns_kept": 444,
+          "columns_total": 587
         },
         {
-          "leak_rate": 20.83,
-          "reuse_rate": 95.0,
-          "leaked": 25,
-          "reused": 114,
-          "total": 120
-        },
-        {
-          "leak_rate": 13.33,
-          "reuse_rate": 95.83,
-          "leaked": 16,
-          "reused": 115,
-          "total": 120
-        },
-        {
-          "leak_rate": 20.83,
-          "reuse_rate": 95.83,
-          "leaked": 25,
-          "reused": 115,
-          "total": 120
+          "leak_rate": 14.17,
+          "reuse_rate": 94.17,
+          "leaked": 17,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 452,
+          "columns_total": 604
         },
         {
           "leak_rate": 10.83,
-          "reuse_rate": 94.17,
+          "reuse_rate": 95.83,
           "leaked": 13,
-          "reused": 113,
-          "total": 120
-        },
-        {
-          "leak_rate": 17.5,
-          "reuse_rate": 95.83,
-          "leaked": 21,
           "reused": 115,
-          "total": 120
+          "total": 120,
+          "columns_kept": 418,
+          "columns_total": 590
         },
         {
-          "leak_rate": 16.67,
-          "reuse_rate": 94.17,
-          "leaked": 20,
-          "reused": 113,
-          "total": 120
-        },
-        {
-          "leak_rate": 19.17,
-          "reuse_rate": 95.83,
-          "leaked": 23,
-          "reused": 115,
-          "total": 120
-        },
-        {
-          "leak_rate": 15.0,
+          "leak_rate": 14.17,
           "reuse_rate": 93.33,
-          "leaked": 18,
+          "leaked": 17,
           "reused": 112,
-          "total": 120
+          "total": 120,
+          "columns_kept": 454,
+          "columns_total": 596
         },
         {
-          "leak_rate": 15.83,
-          "reuse_rate": 95.83,
-          "leaked": 19,
-          "reused": 115,
-          "total": 120
+          "leak_rate": 10.83,
+          "reuse_rate": 93.33,
+          "leaked": 13,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 446,
+          "columns_total": 588
         },
         {
-          "leak_rate": 16.67,
+          "leak_rate": 12.5,
           "reuse_rate": 95.0,
-          "leaked": 20,
+          "leaked": 15,
           "reused": 114,
-          "total": 120
+          "total": 120,
+          "columns_kept": 434,
+          "columns_total": 580
         },
         {
-          "leak_rate": 19.17,
-          "reuse_rate": 95.83,
-          "leaked": 23,
-          "reused": 115,
-          "total": 120
-        },
-        {
-          "leak_rate": 16.67,
-          "reuse_rate": 95.83,
-          "leaked": 20,
-          "reused": 115,
-          "total": 120
-        },
-        {
-          "leak_rate": 17.5,
-          "reuse_rate": 95.0,
-          "leaked": 21,
-          "reused": 114,
-          "total": 120
+          "leak_rate": 8.33,
+          "reuse_rate": 91.67,
+          "leaked": 10,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 458,
+          "columns_total": 609
         },
         {
           "leak_rate": 13.33,
-          "reuse_rate": 95.83,
+          "reuse_rate": 93.33,
           "leaked": 16,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 455,
+          "columns_total": 605
+        },
+        {
+          "leak_rate": 1.67,
+          "reuse_rate": 84.17,
+          "leaked": 2,
+          "reused": 101,
+          "total": 120,
+          "columns_kept": 452,
+          "columns_total": 591
+        },
+        {
+          "leak_rate": 17.5,
+          "reuse_rate": 95.83,
+          "leaked": 21,
           "reused": 115,
-          "total": 120
+          "total": 120,
+          "columns_kept": 444,
+          "columns_total": 601
+        },
+        {
+          "leak_rate": 5.0,
+          "reuse_rate": 90.0,
+          "leaked": 6,
+          "reused": 108,
+          "total": 120,
+          "columns_kept": 459,
+          "columns_total": 602
+        },
+        {
+          "leak_rate": 9.17,
+          "reuse_rate": 95.0,
+          "leaked": 11,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 458,
+          "columns_total": 598
+        },
+        {
+          "leak_rate": 11.67,
+          "reuse_rate": 93.33,
+          "leaked": 14,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 439,
+          "columns_total": 596
+        },
+        {
+          "leak_rate": 18.33,
+          "reuse_rate": 94.17,
+          "leaked": 22,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 441,
+          "columns_total": 611
+        },
+        {
+          "leak_rate": 5.0,
+          "reuse_rate": 87.5,
+          "leaked": 6,
+          "reused": 105,
+          "total": 120,
+          "columns_kept": 453,
+          "columns_total": 607
         },
         {
           "leak_rate": 20.0,
           "reuse_rate": 95.83,
           "leaked": 24,
           "reused": 115,
-          "total": 120
-        }
-      ]
-    },
-    "0.75": {
-      "completeness": 0.75,
-      "leak_mean": 0.0,
-      "leak_sd": 0.0,
-      "reuse_mean": 82.61,
-      "reuse_sd": 2.28,
-      "per_seed": [
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
+          "total": 120,
+          "columns_kept": 449,
+          "columns_total": 603
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 77.5,
-          "leaked": 0,
-          "reused": 93,
-          "total": 120
+          "leak_rate": 7.5,
+          "reuse_rate": 90.83,
+          "leaked": 9,
+          "reused": 109,
+          "total": 120,
+          "columns_kept": 441,
+          "columns_total": 605
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
+          "leak_rate": 12.5,
+          "reuse_rate": 94.17,
+          "leaked": 15,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 456,
+          "columns_total": 591
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.0,
-          "leaked": 0,
-          "reused": 96,
-          "total": 120
+          "leak_rate": 14.17,
+          "reuse_rate": 91.67,
+          "leaked": 17,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 453,
+          "columns_total": 592
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.83,
-          "leaked": 0,
-          "reused": 103,
-          "total": 120
+          "leak_rate": 15.0,
+          "reuse_rate": 94.17,
+          "leaked": 18,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 437,
+          "columns_total": 583
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.0,
-          "leaked": 0,
-          "reused": 96,
-          "total": 120
+          "leak_rate": 12.5,
+          "reuse_rate": 95.0,
+          "leaked": 15,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 464,
+          "columns_total": 609
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 14.17,
+          "reuse_rate": 94.17,
+          "leaked": 17,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 452,
+          "columns_total": 613
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 17.5,
+          "reuse_rate": 95.0,
+          "leaked": 21,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 436,
+          "columns_total": 586
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 10.83,
+          "reuse_rate": 92.5,
+          "leaked": 13,
+          "reused": 111,
+          "total": 120,
+          "columns_kept": 443,
+          "columns_total": 599
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 15.0,
+          "reuse_rate": 95.0,
+          "leaked": 18,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 435,
+          "columns_total": 576
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 82.5,
-          "leaked": 0,
-          "reused": 99,
-          "total": 120
+          "leak_rate": 12.5,
+          "reuse_rate": 95.0,
+          "leaked": 15,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 438,
+          "columns_total": 608
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 15.83,
+          "reuse_rate": 95.83,
+          "leaked": 19,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 447,
+          "columns_total": 605
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 82.5,
-          "leaked": 0,
-          "reused": 99,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 84.17,
-          "leaked": 0,
-          "reused": 101,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 84.17,
-          "leaked": 0,
-          "reused": 101,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 79.17,
-          "leaked": 0,
-          "reused": 95,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.0,
-          "leaked": 0,
-          "reused": 102,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.0,
-          "leaked": 0,
-          "reused": 102,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.0,
-          "leaked": 0,
-          "reused": 102,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
+          "leak_rate": 10.83,
+          "reuse_rate": 91.67,
+          "leaked": 13,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 444,
+          "columns_total": 590
         }
       ]
     },
     "0.9": {
       "completeness": 0.9,
-      "leak_mean": 0.0,
-      "leak_sd": 0.0,
-      "reuse_mean": 82.61,
-      "reuse_sd": 2.28,
+      "method": "independent",
+      "observed_kept_fraction": 0.8966,
+      "leak_mean": 9.61,
+      "leak_sd": 4.43,
+      "reuse_mean": 91.28,
+      "reuse_sd": 3.54,
       "per_seed": [
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 77.5,
-          "leaked": 0,
-          "reused": 93,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.0,
-          "leaked": 0,
-          "reused": 96,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
+          "leak_rate": 6.67,
           "reuse_rate": 85.83,
-          "leaked": 0,
+          "leaked": 8,
           "reused": 103,
-          "total": 120
+          "total": 120,
+          "columns_kept": 543,
+          "columns_total": 605
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.0,
-          "leaked": 0,
-          "reused": 96,
-          "total": 120
+          "leak_rate": 11.67,
+          "reuse_rate": 87.5,
+          "leaked": 14,
+          "reused": 105,
+          "total": 120,
+          "columns_kept": 545,
+          "columns_total": 596
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 14.17,
+          "reuse_rate": 95.0,
+          "leaked": 17,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 528,
+          "columns_total": 587
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 8.33,
+          "reuse_rate": 88.33,
+          "leaked": 10,
+          "reused": 106,
+          "total": 120,
+          "columns_kept": 550,
+          "columns_total": 604
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 10.0,
+          "reuse_rate": 95.83,
+          "leaked": 12,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 516,
+          "columns_total": 590
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 10.83,
+          "reuse_rate": 90.83,
+          "leaked": 13,
+          "reused": 109,
+          "total": 120,
+          "columns_kept": 536,
+          "columns_total": 596
+        },
+        {
+          "leak_rate": 3.33,
+          "reuse_rate": 86.67,
+          "leaked": 4,
+          "reused": 104,
+          "total": 120,
+          "columns_kept": 526,
+          "columns_total": 588
+        },
+        {
+          "leak_rate": 10.0,
+          "reuse_rate": 93.33,
+          "leaked": 12,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 517,
+          "columns_total": 580
+        },
+        {
+          "leak_rate": 7.5,
+          "reuse_rate": 90.83,
+          "leaked": 9,
+          "reused": 109,
+          "total": 120,
+          "columns_kept": 539,
+          "columns_total": 609
+        },
+        {
+          "leak_rate": 13.33,
+          "reuse_rate": 93.33,
+          "leaked": 16,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 542,
+          "columns_total": 605
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 536,
+          "columns_total": 591
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 14.17,
+          "reuse_rate": 95.83,
+          "leaked": 17,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 528,
+          "columns_total": 601
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
+          "leak_rate": 4.17,
+          "reuse_rate": 89.17,
+          "leaked": 5,
+          "reused": 107,
+          "total": 120,
+          "columns_kept": 543,
+          "columns_total": 602
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
+          "leak_rate": 1.67,
+          "reuse_rate": 88.33,
+          "leaked": 2,
+          "reused": 106,
+          "total": 120,
+          "columns_kept": 551,
+          "columns_total": 598
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 82.5,
-          "leaked": 0,
-          "reused": 99,
-          "total": 120
+          "leak_rate": 10.83,
+          "reuse_rate": 93.33,
+          "leaked": 13,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 523,
+          "columns_total": 596
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 18.33,
+          "reuse_rate": 94.17,
+          "leaked": 22,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 546,
+          "columns_total": 611
         },
         {
-          "leak_rate": 0.0,
+          "leak_rate": 0.83,
           "reuse_rate": 84.17,
-          "leaked": 0,
+          "leaked": 1,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 546,
+          "columns_total": 607
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 15.0,
+          "reuse_rate": 95.83,
+          "leaked": 18,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 542,
+          "columns_total": 603
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 84.17,
-          "leaked": 0,
-          "reused": 101,
-          "total": 120
+          "leak_rate": 6.67,
+          "reuse_rate": 90.83,
+          "leaked": 8,
+          "reused": 109,
+          "total": 120,
+          "columns_kept": 541,
+          "columns_total": 605
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 12.5,
+          "reuse_rate": 94.17,
+          "leaked": 15,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 530,
+          "columns_total": 591
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 9.17,
+          "reuse_rate": 90.0,
+          "leaked": 11,
+          "reused": 108,
+          "total": 120,
+          "columns_kept": 530,
+          "columns_total": 592
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 79.17,
-          "leaked": 0,
-          "reused": 95,
-          "total": 120
+          "leak_rate": 15.0,
+          "reuse_rate": 94.17,
+          "leaked": 18,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 533,
+          "columns_total": 583
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.0,
-          "leaked": 0,
-          "reused": 102,
-          "total": 120
+          "leak_rate": 12.5,
+          "reuse_rate": 95.0,
+          "leaked": 15,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 557,
+          "columns_total": 609
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.0,
-          "leaked": 0,
-          "reused": 102,
-          "total": 120
+          "leak_rate": 7.5,
+          "reuse_rate": 88.33,
+          "leaked": 9,
+          "reused": 106,
+          "total": 120,
+          "columns_kept": 550,
+          "columns_total": 613
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
+          "leak_rate": 13.33,
+          "reuse_rate": 91.67,
+          "leaked": 16,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 520,
+          "columns_total": 586
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 9.17,
+          "reuse_rate": 91.67,
+          "leaked": 11,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 533,
+          "columns_total": 599
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
+          "leak_rate": 14.17,
+          "reuse_rate": 95.0,
+          "leaked": 17,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 513,
+          "columns_total": 576
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
+          "leak_rate": 10.0,
+          "reuse_rate": 94.17,
+          "leaked": 12,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 536,
+          "columns_total": 608
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.0,
-          "leaked": 0,
-          "reused": 102,
-          "total": 120
+          "leak_rate": 6.67,
+          "reuse_rate": 90.83,
+          "leaked": 8,
+          "reused": 109,
+          "total": 120,
+          "columns_kept": 544,
+          "columns_total": 605
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
+          "leak_rate": 10.83,
+          "reuse_rate": 91.67,
+          "leaked": 13,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 528,
+          "columns_total": 590
         }
       ]
     },
     "0.95": {
       "completeness": 0.95,
-      "leak_mean": 0.0,
-      "leak_sd": 0.0,
-      "reuse_mean": 82.61,
-      "reuse_sd": 2.28,
+      "method": "independent",
+      "observed_kept_fraction": 0.9469,
+      "leak_mean": 6.78,
+      "leak_sd": 4.59,
+      "reuse_mean": 89.08,
+      "reuse_sd": 4.66,
       "per_seed": [
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 77.5,
-          "leaked": 0,
-          "reused": 93,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.0,
-          "leaked": 0,
-          "reused": 96,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
+          "leak_rate": 6.67,
           "reuse_rate": 85.83,
-          "leaked": 0,
+          "leaked": 8,
           "reused": 103,
-          "total": 120
+          "total": 120,
+          "columns_kept": 582,
+          "columns_total": 605
+        },
+        {
+          "leak_rate": 10.0,
+          "reuse_rate": 87.5,
+          "leaked": 12,
+          "reused": 105,
+          "total": 120,
+          "columns_kept": 568,
+          "columns_total": 596
+        },
+        {
+          "leak_rate": 0.0,
+          "reuse_rate": 80.83,
+          "leaked": 0,
+          "reused": 97,
+          "total": 120,
+          "columns_kept": 559,
+          "columns_total": 587
+        },
+        {
+          "leak_rate": 5.0,
+          "reuse_rate": 85.0,
+          "leaked": 6,
+          "reused": 102,
+          "total": 120,
+          "columns_kept": 580,
+          "columns_total": 604
+        },
+        {
+          "leak_rate": 10.0,
+          "reuse_rate": 95.83,
+          "leaked": 12,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 553,
+          "columns_total": 590
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 564,
+          "columns_total": 596
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 3.33,
+          "reuse_rate": 86.67,
+          "leaked": 4,
+          "reused": 104,
+          "total": 120,
+          "columns_kept": 558,
+          "columns_total": 588
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 10.0,
+          "reuse_rate": 93.33,
+          "leaked": 12,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 546,
+          "columns_total": 580
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 3.33,
+          "reuse_rate": 86.67,
+          "leaked": 4,
+          "reused": 104,
+          "total": 120,
+          "columns_kept": 567,
+          "columns_total": 609
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 11.67,
+          "reuse_rate": 93.33,
+          "leaked": 14,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 574,
+          "columns_total": 605
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 559,
+          "columns_total": 591
+        },
+        {
+          "leak_rate": 12.5,
+          "reuse_rate": 94.17,
+          "leaked": 15,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 564,
+          "columns_total": 601
+        },
+        {
+          "leak_rate": 4.17,
+          "reuse_rate": 89.17,
+          "leaked": 5,
+          "reused": 107,
+          "total": 120,
+          "columns_kept": 577,
+          "columns_total": 602
+        },
+        {
+          "leak_rate": 1.67,
+          "reuse_rate": 88.33,
+          "leaked": 2,
+          "reused": 106,
+          "total": 120,
+          "columns_kept": 572,
+          "columns_total": 598
+        },
+        {
+          "leak_rate": 10.83,
+          "reuse_rate": 93.33,
+          "leaked": 13,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 565,
+          "columns_total": 596
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 81.67,
           "leaked": 0,
           "reused": 98,
-          "total": 120
+          "total": 120,
+          "columns_kept": 582,
+          "columns_total": 611
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
+          "leak_rate": 0.83,
+          "reuse_rate": 84.17,
+          "leaked": 1,
+          "reused": 101,
+          "total": 120,
+          "columns_kept": 569,
+          "columns_total": 607
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
+          "leak_rate": 13.33,
+          "reuse_rate": 95.0,
+          "leaked": 16,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 577,
+          "columns_total": 603
         },
         {
-          "leak_rate": 0.0,
+          "leak_rate": 6.67,
+          "reuse_rate": 90.83,
+          "leaked": 8,
+          "reused": 109,
+          "total": 120,
+          "columns_kept": 572,
+          "columns_total": 605
+        },
+        {
+          "leak_rate": 12.5,
+          "reuse_rate": 94.17,
+          "leaked": 15,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 560,
+          "columns_total": 591
+        },
+        {
+          "leak_rate": 1.67,
           "reuse_rate": 82.5,
-          "leaked": 0,
+          "leaked": 2,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 562,
+          "columns_total": 592
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
+          "leak_rate": 15.0,
+          "reuse_rate": 94.17,
+          "leaked": 18,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 557,
+          "columns_total": 583
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 84.17,
-          "leaked": 0,
-          "reused": 101,
-          "total": 120
+          "leak_rate": 8.33,
+          "reuse_rate": 91.67,
+          "leaked": 10,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 581,
+          "columns_total": 609
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 84.17,
-          "leaked": 0,
-          "reused": 101,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 81.67,
-          "leaked": 0,
-          "reused": 98,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 79.17,
-          "leaked": 0,
-          "reused": 95,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
+          "leak_rate": 2.5,
           "reuse_rate": 85.0,
-          "leaked": 0,
+          "leaked": 3,
           "reused": 102,
-          "total": 120
+          "total": 120,
+          "columns_kept": 579,
+          "columns_total": 613
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.0,
-          "leaked": 0,
-          "reused": 102,
-          "total": 120
+          "leak_rate": 10.83,
+          "reuse_rate": 91.67,
+          "leaked": 13,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 550,
+          "columns_total": 586
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
+          "leak_rate": 6.67,
+          "reuse_rate": 90.0,
+          "leaked": 8,
+          "reused": 108,
+          "total": 120,
+          "columns_kept": 567,
+          "columns_total": 599
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 11.67,
+          "reuse_rate": 92.5,
+          "leaked": 14,
+          "reused": 111,
+          "total": 120,
+          "columns_kept": 544,
+          "columns_total": 576
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
+          "leak_rate": 7.5,
+          "reuse_rate": 94.17,
+          "leaked": 9,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 567,
+          "columns_total": 608
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
+          "leak_rate": 5.83,
+          "reuse_rate": 90.83,
+          "leaked": 7,
+          "reused": 109,
+          "total": 120,
+          "columns_kept": 565,
+          "columns_total": 605
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.0,
-          "leaked": 0,
-          "reused": 102,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
+          "leak_rate": 10.83,
+          "reuse_rate": 91.67,
+          "leaked": 13,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 554,
+          "columns_total": 590
         }
       ]
     },
     "1.0": {
       "completeness": 1.0,
+      "method": "independent",
+      "observed_kept_fraction": 1.0,
       "leak_mean": 0.0,
       "leak_sd": 0.0,
       "reuse_mean": 82.61,
@@ -888,210 +1138,270 @@
           "reuse_rate": 80.83,
           "leaked": 0,
           "reused": 97,
-          "total": 120
+          "total": 120,
+          "columns_kept": 605,
+          "columns_total": 605
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 77.5,
           "leaked": 0,
           "reused": 93,
-          "total": 120
+          "total": 120,
+          "columns_kept": 596,
+          "columns_total": 596
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.83,
           "leaked": 0,
           "reused": 97,
-          "total": 120
+          "total": 120,
+          "columns_kept": 587,
+          "columns_total": 587
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 604,
+          "columns_total": 604
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.83,
           "leaked": 0,
           "reused": 103,
-          "total": 120
+          "total": 120,
+          "columns_kept": 590,
+          "columns_total": 590
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 596,
+          "columns_total": 596
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 588,
+          "columns_total": 588
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 580,
+          "columns_total": 580
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 609,
+          "columns_total": 609
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 81.67,
           "leaked": 0,
           "reused": 98,
-          "total": 120
+          "total": 120,
+          "columns_kept": 605,
+          "columns_total": 605
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 591,
+          "columns_total": 591
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 81.67,
           "leaked": 0,
           "reused": 98,
-          "total": 120
+          "total": 120,
+          "columns_kept": 601,
+          "columns_total": 601
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 602,
+          "columns_total": 602
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 598,
+          "columns_total": 598
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 596,
+          "columns_total": 596
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 81.67,
           "leaked": 0,
           "reused": 98,
-          "total": 120
+          "total": 120,
+          "columns_kept": 611,
+          "columns_total": 611
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 84.17,
           "leaked": 0,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 607,
+          "columns_total": 607
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 81.67,
           "leaked": 0,
           "reused": 98,
-          "total": 120
+          "total": 120,
+          "columns_kept": 603,
+          "columns_total": 603
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 84.17,
           "leaked": 0,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 605,
+          "columns_total": 605
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 81.67,
           "leaked": 0,
           "reused": 98,
-          "total": 120
+          "total": 120,
+          "columns_kept": 591,
+          "columns_total": 591
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 81.67,
           "leaked": 0,
           "reused": 98,
-          "total": 120
+          "total": 120,
+          "columns_kept": 592,
+          "columns_total": 592
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 79.17,
           "leaked": 0,
           "reused": 95,
-          "total": 120
+          "total": 120,
+          "columns_kept": 583,
+          "columns_total": 583
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.0,
           "leaked": 0,
           "reused": 102,
-          "total": 120
+          "total": 120,
+          "columns_kept": 609,
+          "columns_total": 609
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.0,
           "leaked": 0,
           "reused": 102,
-          "total": 120
+          "total": 120,
+          "columns_kept": 613,
+          "columns_total": 613
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.83,
           "leaked": 0,
           "reused": 97,
-          "total": 120
+          "total": 120,
+          "columns_kept": 586,
+          "columns_total": 586
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 599,
+          "columns_total": 599
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.83,
           "leaked": 0,
           "reused": 97,
-          "total": 120
+          "total": 120,
+          "columns_kept": 576,
+          "columns_total": 576
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 608,
+          "columns_total": 608
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.0,
           "leaked": 0,
           "reused": 102,
-          "total": 120
+          "total": 120,
+          "columns_kept": 605,
+          "columns_total": 605
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.83,
           "leaked": 0,
           "reused": 97,
-          "total": 120
+          "total": 120,
+          "columns_kept": 590,
+          "columns_total": 590
         }
       ]
     }
@@ -1099,663 +1409,851 @@
   "tpch": {
     "0.5": {
       "completeness": 0.5,
-      "leak_mean": 10.28,
-      "leak_sd": 4.65,
-      "reuse_mean": 90.0,
-      "reuse_sd": 4.33,
+      "method": "independent",
+      "observed_kept_fraction": 0.5005,
+      "leak_mean": 13.08,
+      "leak_sd": 4.17,
+      "reuse_mean": 91.89,
+      "reuse_sd": 3.35,
       "per_seed": [
         {
-          "leak_rate": 12.5,
-          "reuse_rate": 90.0,
-          "leaked": 15,
-          "reused": 108,
-          "total": 120
-        },
-        {
-          "leak_rate": 11.67,
-          "reuse_rate": 90.83,
-          "leaked": 14,
-          "reused": 109,
-          "total": 120
-        },
-        {
-          "leak_rate": 11.67,
-          "reuse_rate": 94.17,
-          "leaked": 14,
-          "reused": 113,
-          "total": 120
-        },
-        {
-          "leak_rate": 5.0,
-          "reuse_rate": 88.33,
-          "leaked": 6,
-          "reused": 106,
-          "total": 120
-        },
-        {
-          "leak_rate": 10.0,
-          "reuse_rate": 91.67,
-          "leaked": 12,
-          "reused": 110,
-          "total": 120
-        },
-        {
-          "leak_rate": 3.33,
-          "reuse_rate": 90.0,
-          "leaked": 4,
-          "reused": 108,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.0,
-          "leaked": 0,
-          "reused": 96,
-          "total": 120
-        },
-        {
-          "leak_rate": 10.0,
-          "reuse_rate": 88.33,
-          "leaked": 12,
-          "reused": 106,
-          "total": 120
-        },
-        {
-          "leak_rate": 7.5,
-          "reuse_rate": 87.5,
-          "leaked": 9,
-          "reused": 105,
-          "total": 120
-        },
-        {
-          "leak_rate": 5.83,
-          "reuse_rate": 76.67,
-          "leaked": 7,
-          "reused": 92,
-          "total": 120
-        },
-        {
-          "leak_rate": 2.5,
+          "leak_rate": 15.83,
           "reuse_rate": 92.5,
-          "leaked": 3,
+          "leaked": 19,
           "reused": 111,
-          "total": 120
+          "total": 120,
+          "columns_kept": 609,
+          "columns_total": 1198
         },
         {
-          "leak_rate": 19.17,
-          "reuse_rate": 95.0,
-          "leaked": 23,
-          "reused": 114,
-          "total": 120
+          "leak_rate": 15.83,
+          "reuse_rate": 94.17,
+          "leaked": 19,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 577,
+          "columns_total": 1208
+        },
+        {
+          "leak_rate": 15.0,
+          "reuse_rate": 94.17,
+          "leaked": 18,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 566,
+          "columns_total": 1152
+        },
+        {
+          "leak_rate": 9.17,
+          "reuse_rate": 90.83,
+          "leaked": 11,
+          "reused": 109,
+          "total": 120,
+          "columns_kept": 603,
+          "columns_total": 1196
         },
         {
           "leak_rate": 14.17,
           "reuse_rate": 95.0,
           "leaked": 17,
           "reused": 114,
-          "total": 120
-        },
-        {
-          "leak_rate": 12.5,
-          "reuse_rate": 90.83,
-          "leaked": 15,
-          "reused": 109,
-          "total": 120
-        },
-        {
-          "leak_rate": 9.17,
-          "reuse_rate": 94.17,
-          "leaked": 11,
-          "reused": 113,
-          "total": 120
+          "total": 120,
+          "columns_kept": 545,
+          "columns_total": 1128
         },
         {
           "leak_rate": 8.33,
-          "reuse_rate": 86.67,
+          "reuse_rate": 93.33,
           "leaked": 10,
-          "reused": 104,
-          "total": 120
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 585,
+          "columns_total": 1135
         },
         {
-          "leak_rate": 13.33,
+          "leak_rate": 15.83,
+          "reuse_rate": 93.33,
+          "leaked": 19,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 600,
+          "columns_total": 1185
+        },
+        {
+          "leak_rate": 7.5,
           "reuse_rate": 86.67,
-          "leaked": 16,
+          "leaked": 9,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 615,
+          "columns_total": 1176
         },
         {
           "leak_rate": 14.17,
-          "reuse_rate": 90.83,
+          "reuse_rate": 93.33,
           "leaked": 17,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 595,
+          "columns_total": 1197
+        },
+        {
+          "leak_rate": 20.0,
+          "reuse_rate": 90.83,
+          "leaked": 24,
           "reused": 109,
-          "total": 120
+          "total": 120,
+          "columns_kept": 624,
+          "columns_total": 1246
         },
         {
-          "leak_rate": 6.67,
-          "reuse_rate": 91.67,
-          "leaked": 8,
-          "reused": 110,
-          "total": 120
+          "leak_rate": 3.33,
+          "reuse_rate": 94.17,
+          "leaked": 4,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 556,
+          "columns_total": 1126
         },
         {
-          "leak_rate": 10.83,
-          "reuse_rate": 91.67,
-          "leaked": 13,
-          "reused": 110,
-          "total": 120
+          "leak_rate": 20.83,
+          "reuse_rate": 95.0,
+          "leaked": 25,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 623,
+          "columns_total": 1239
         },
         {
-          "leak_rate": 16.67,
+          "leak_rate": 11.67,
+          "reuse_rate": 95.0,
+          "leaked": 14,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 573,
+          "columns_total": 1154
+        },
+        {
+          "leak_rate": 14.17,
           "reuse_rate": 93.33,
-          "leaked": 20,
+          "leaked": 17,
           "reused": 112,
-          "total": 120
+          "total": 120,
+          "columns_kept": 590,
+          "columns_total": 1172
         },
         {
-          "leak_rate": 9.17,
+          "leak_rate": 8.33,
           "reuse_rate": 93.33,
-          "leaked": 11,
+          "leaked": 10,
           "reused": 112,
-          "total": 120
+          "total": 120,
+          "columns_kept": 614,
+          "columns_total": 1193
         },
         {
           "leak_rate": 12.5,
-          "reuse_rate": 87.5,
+          "reuse_rate": 88.33,
           "leaked": 15,
+          "reused": 106,
+          "total": 120,
+          "columns_kept": 594,
+          "columns_total": 1210
+        },
+        {
+          "leak_rate": 16.67,
+          "reuse_rate": 87.5,
+          "leaked": 20,
           "reused": 105,
-          "total": 120
+          "total": 120,
+          "columns_kept": 605,
+          "columns_total": 1221
         },
         {
-          "leak_rate": 13.33,
-          "reuse_rate": 90.83,
-          "leaked": 16,
-          "reused": 109,
-          "total": 120
-        },
-        {
-          "leak_rate": 11.67,
+          "leak_rate": 14.17,
           "reuse_rate": 93.33,
-          "leaked": 14,
+          "leaked": 17,
           "reused": 112,
-          "total": 120
+          "total": 120,
+          "columns_kept": 621,
+          "columns_total": 1226
         },
         {
-          "leak_rate": 21.67,
-          "reuse_rate": 95.0,
-          "leaked": 26,
-          "reused": 114,
-          "total": 120
+          "leak_rate": 10.83,
+          "reuse_rate": 94.17,
+          "leaked": 13,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 544,
+          "columns_total": 1127
         },
         {
-          "leak_rate": 11.67,
-          "reuse_rate": 90.83,
-          "leaked": 14,
-          "reused": 109,
-          "total": 120
+          "leak_rate": 15.83,
+          "reuse_rate": 95.83,
+          "leaked": 19,
+          "reused": 115,
+          "total": 120,
+          "columns_kept": 604,
+          "columns_total": 1166
+        },
+        {
+          "leak_rate": 18.33,
+          "reuse_rate": 93.33,
+          "leaked": 22,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 589,
+          "columns_total": 1154
+        },
+        {
+          "leak_rate": 10.83,
+          "reuse_rate": 94.17,
+          "leaked": 13,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 580,
+          "columns_total": 1178
+        },
+        {
+          "leak_rate": 12.5,
+          "reuse_rate": 88.33,
+          "leaked": 15,
+          "reused": 106,
+          "total": 120,
+          "columns_kept": 614,
+          "columns_total": 1203
+        },
+        {
+          "leak_rate": 20.0,
+          "reuse_rate": 91.67,
+          "leaked": 24,
+          "reused": 110,
+          "total": 120,
+          "columns_kept": 606,
+          "columns_total": 1234
         },
         {
           "leak_rate": 10.0,
-          "reuse_rate": 81.67,
-          "leaked": 12,
-          "reused": 98,
-          "total": 120
-        },
-        {
-          "leak_rate": 4.17,
           "reuse_rate": 88.33,
-          "leaked": 5,
+          "leaked": 12,
           "reused": 106,
-          "total": 120
+          "total": 120,
+          "columns_kept": 562,
+          "columns_total": 1135
         },
         {
-          "leak_rate": 9.17,
+          "leak_rate": 16.67,
+          "reuse_rate": 87.5,
+          "leaked": 20,
+          "reused": 105,
+          "total": 120,
+          "columns_kept": 643,
+          "columns_total": 1259
+        },
+        {
+          "leak_rate": 14.17,
+          "reuse_rate": 92.5,
+          "leaked": 17,
+          "reused": 111,
+          "total": 120,
+          "columns_kept": 604,
+          "columns_total": 1187
+        },
+        {
+          "leak_rate": 8.33,
+          "reuse_rate": 80.0,
+          "leaked": 10,
+          "reused": 96,
+          "total": 120,
+          "columns_kept": 575,
+          "columns_total": 1209
+        },
+        {
+          "leak_rate": 10.0,
           "reuse_rate": 93.33,
-          "leaked": 11,
+          "leaked": 12,
           "reused": 112,
-          "total": 120
+          "total": 120,
+          "columns_kept": 581,
+          "columns_total": 1154
+        },
+        {
+          "leak_rate": 7.5,
+          "reuse_rate": 93.33,
+          "leaked": 9,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 591,
+          "columns_total": 1169
         }
       ]
     },
     "0.75": {
       "completeness": 0.75,
-      "leak_mean": 0.86,
-      "leak_sd": 1.09,
-      "reuse_mean": 81.69,
-      "reuse_sd": 4.71,
+      "method": "independent",
+      "observed_kept_fraction": 0.7494,
+      "leak_mean": 4.36,
+      "leak_sd": 4.58,
+      "reuse_mean": 85.08,
+      "reuse_sd": 6.3,
       "per_seed": [
         {
-          "leak_rate": 0.0,
+          "leak_rate": 1.67,
           "reuse_rate": 79.17,
-          "leaked": 0,
+          "leaked": 2,
           "reused": 95,
-          "total": 120
+          "total": 120,
+          "columns_kept": 900,
+          "columns_total": 1198
+        },
+        {
+          "leak_rate": 14.17,
+          "reuse_rate": 93.33,
+          "leaked": 17,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 901,
+          "columns_total": 1208
+        },
+        {
+          "leak_rate": 10.83,
+          "reuse_rate": 93.33,
+          "leaked": 13,
+          "reused": 112,
+          "total": 120,
+          "columns_kept": 857,
+          "columns_total": 1152
+        },
+        {
+          "leak_rate": 1.67,
+          "reuse_rate": 86.67,
+          "leaked": 2,
+          "reused": 104,
+          "total": 120,
+          "columns_kept": 899,
+          "columns_total": 1196
+        },
+        {
+          "leak_rate": 14.17,
+          "reuse_rate": 95.0,
+          "leaked": 17,
+          "reused": 114,
+          "total": 120,
+          "columns_kept": 816,
+          "columns_total": 1128
+        },
+        {
+          "leak_rate": 0.0,
+          "reuse_rate": 86.67,
+          "leaked": 0,
+          "reused": 104,
+          "total": 120,
+          "columns_kept": 866,
+          "columns_total": 1135
+        },
+        {
+          "leak_rate": 0.83,
+          "reuse_rate": 80.0,
+          "leaked": 1,
+          "reused": 96,
+          "total": 120,
+          "columns_kept": 887,
+          "columns_total": 1185
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 885,
+          "columns_total": 1176
+        },
+        {
+          "leak_rate": 8.33,
+          "reuse_rate": 89.17,
+          "leaked": 10,
+          "reused": 107,
+          "total": 120,
+          "columns_kept": 920,
+          "columns_total": 1197
+        },
+        {
+          "leak_rate": 0.0,
+          "reuse_rate": 71.67,
+          "leaked": 0,
+          "reused": 86,
+          "total": 120,
+          "columns_kept": 940,
+          "columns_total": 1246
+        },
+        {
+          "leak_rate": 1.67,
+          "reuse_rate": 92.5,
+          "leaked": 2,
+          "reused": 111,
+          "total": 120,
+          "columns_kept": 857,
+          "columns_total": 1126
+        },
+        {
+          "leak_rate": 6.67,
+          "reuse_rate": 83.33,
+          "leaked": 8,
+          "reused": 100,
+          "total": 120,
+          "columns_kept": 943,
+          "columns_total": 1239
+        },
+        {
+          "leak_rate": 10.83,
+          "reuse_rate": 94.17,
+          "leaked": 13,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 870,
+          "columns_total": 1154
+        },
+        {
+          "leak_rate": 0.83,
+          "reuse_rate": 83.33,
+          "leaked": 1,
+          "reused": 100,
+          "total": 120,
+          "columns_kept": 899,
+          "columns_total": 1172
+        },
+        {
+          "leak_rate": 0.83,
+          "reuse_rate": 88.33,
+          "leaked": 1,
+          "reused": 106,
+          "total": 120,
+          "columns_kept": 899,
+          "columns_total": 1193
+        },
+        {
+          "leak_rate": 0.0,
+          "reuse_rate": 80.0,
+          "leaked": 0,
+          "reused": 96,
+          "total": 120,
+          "columns_kept": 884,
+          "columns_total": 1210
+        },
+        {
+          "leak_rate": 0.83,
+          "reuse_rate": 74.17,
+          "leaked": 1,
+          "reused": 89,
+          "total": 120,
+          "columns_kept": 902,
+          "columns_total": 1221
+        },
+        {
+          "leak_rate": 6.67,
+          "reuse_rate": 86.67,
+          "leaked": 8,
+          "reused": 104,
+          "total": 120,
+          "columns_kept": 904,
+          "columns_total": 1226
+        },
+        {
+          "leak_rate": 8.33,
+          "reuse_rate": 94.17,
+          "leaked": 10,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 850,
+          "columns_total": 1127
         },
         {
           "leak_rate": 1.67,
           "reuse_rate": 84.17,
           "leaked": 2,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 893,
+          "columns_total": 1166
         },
         {
           "leak_rate": 1.67,
-          "reuse_rate": 86.67,
-          "leaked": 2,
-          "reused": 104,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.83,
-          "leaked": 0,
-          "reused": 103,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.0,
-          "leaked": 0,
-          "reused": 96,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.83,
-          "reuse_rate": 80.0,
-          "leaked": 1,
-          "reused": 96,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.83,
-          "leaked": 0,
-          "reused": 97,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.83,
-          "reuse_rate": 71.67,
-          "leaked": 1,
-          "reused": 86,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.83,
-          "reuse_rate": 90.83,
-          "leaked": 1,
-          "reused": 109,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.83,
-          "reuse_rate": 78.33,
-          "leaked": 1,
-          "reused": 94,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
-        },
-        {
-          "leak_rate": 1.67,
-          "reuse_rate": 83.33,
-          "leaked": 2,
-          "reused": 100,
-          "total": 120
-        },
-        {
-          "leak_rate": 1.67,
-          "reuse_rate": 88.33,
-          "leaked": 2,
-          "reused": 106,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.83,
-          "reuse_rate": 80.0,
-          "leaked": 1,
-          "reused": 96,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 74.17,
-          "leaked": 0,
-          "reused": 89,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 80.0,
-          "leaked": 0,
-          "reused": 96,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 85.83,
-          "leaked": 0,
-          "reused": 103,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 83.33,
-          "leaked": 0,
-          "reused": 100,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
           "reuse_rate": 79.17,
-          "leaked": 0,
-          "reused": 95,
-          "total": 120
-        },
-        {
-          "leak_rate": 1.67,
-          "reuse_rate": 86.67,
           "leaked": 2,
-          "reused": 104,
-          "total": 120
+          "reused": 95,
+          "total": 120,
+          "columns_kept": 864,
+          "columns_total": 1154
         },
         {
-          "leak_rate": 0.83,
-          "reuse_rate": 75.83,
-          "leaked": 1,
-          "reused": 91,
-          "total": 120
+          "leak_rate": 9.17,
+          "reuse_rate": 94.17,
+          "leaked": 11,
+          "reused": 113,
+          "total": 120,
+          "columns_kept": 879,
+          "columns_total": 1178
         },
         {
           "leak_rate": 0.0,
-          "reuse_rate": 78.33,
+          "reuse_rate": 75.83,
           "leaked": 0,
-          "reused": 94,
-          "total": 120
+          "reused": 91,
+          "total": 120,
+          "columns_kept": 909,
+          "columns_total": 1203
         },
         {
-          "leak_rate": 5.0,
-          "reuse_rate": 83.33,
-          "leaked": 6,
-          "reused": 100,
-          "total": 120
+          "leak_rate": 0.83,
+          "reuse_rate": 79.17,
+          "leaked": 1,
+          "reused": 95,
+          "total": 120,
+          "columns_kept": 923,
+          "columns_total": 1234
+        },
+        {
+          "leak_rate": 3.33,
+          "reuse_rate": 85.83,
+          "leaked": 4,
+          "reused": 103,
+          "total": 120,
+          "columns_kept": 847,
+          "columns_total": 1135
+        },
+        {
+          "leak_rate": 12.5,
+          "reuse_rate": 85.83,
+          "leaked": 15,
+          "reused": 103,
+          "total": 120,
+          "columns_kept": 915,
+          "columns_total": 1259
         },
         {
           "leak_rate": 1.67,
-          "reuse_rate": 74.17,
+          "reuse_rate": 82.5,
           "leaked": 2,
-          "reused": 89,
-          "total": 120
+          "reused": 99,
+          "total": 120,
+          "columns_kept": 899,
+          "columns_total": 1187
+        },
+        {
+          "leak_rate": 7.5,
+          "reuse_rate": 80.0,
+          "leaked": 9,
+          "reused": 96,
+          "total": 120,
+          "columns_kept": 883,
+          "columns_total": 1209
+        },
+        {
+          "leak_rate": 1.67,
+          "reuse_rate": 85.83,
+          "leaked": 2,
+          "reused": 103,
+          "total": 120,
+          "columns_kept": 856,
+          "columns_total": 1154
         },
         {
           "leak_rate": 2.5,
-          "reuse_rate": 84.17,
-          "leaked": 3,
-          "reused": 101,
-          "total": 120
-        },
-        {
-          "leak_rate": 1.67,
-          "reuse_rate": 74.17,
-          "leaked": 2,
-          "reused": 89,
-          "total": 120
-        },
-        {
-          "leak_rate": 0.0,
-          "reuse_rate": 84.17,
-          "leaked": 0,
-          "reused": 101,
-          "total": 120
-        },
-        {
-          "leak_rate": 1.67,
           "reuse_rate": 88.33,
-          "leaked": 2,
+          "leaked": 3,
           "reused": 106,
-          "total": 120
+          "total": 120,
+          "columns_kept": 885,
+          "columns_total": 1169
         }
       ]
     },
     "0.9": {
       "completeness": 0.9,
-      "leak_mean": 0.0,
-      "leak_sd": 0.0,
-      "reuse_mean": 81.56,
-      "reuse_sd": 4.78,
+      "method": "independent",
+      "observed_kept_fraction": 0.8974,
+      "leak_mean": 0.17,
+      "leak_sd": 0.62,
+      "reuse_mean": 81.64,
+      "reuse_sd": 4.88,
       "per_seed": [
         {
           "leak_rate": 0.0,
           "reuse_rate": 79.17,
           "leaked": 0,
           "reused": 95,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1070,
+          "columns_total": 1198
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1090,
+          "columns_total": 1208
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 84.17,
           "leaked": 0,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1026,
+          "columns_total": 1152
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1080,
+          "columns_total": 1196
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.83,
           "leaked": 0,
           "reused": 103,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1008,
+          "columns_total": 1128
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1016,
+          "columns_total": 1135
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1059,
+          "columns_total": 1185
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1055,
+          "columns_total": 1176
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.83,
           "leaked": 0,
           "reused": 97,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1077,
+          "columns_total": 1197
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 71.67,
           "leaked": 0,
           "reused": 86,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1116,
+          "columns_total": 1246
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 90.83,
           "leaked": 0,
           "reused": 109,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1033,
+          "columns_total": 1126
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 78.33,
           "leaked": 0,
           "reused": 94,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1112,
+          "columns_total": 1239
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1031,
+          "columns_total": 1154
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1067,
+          "columns_total": 1172
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 88.33,
           "leaked": 0,
           "reused": 106,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1066,
+          "columns_total": 1193
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1078,
+          "columns_total": 1210
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 74.17,
           "leaked": 0,
           "reused": 89,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1085,
+          "columns_total": 1221
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1084,
+          "columns_total": 1226
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.83,
           "leaked": 0,
           "reused": 103,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1014,
+          "columns_total": 1127
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1053,
+          "columns_total": 1166
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 79.17,
           "leaked": 0,
           "reused": 95,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1035,
+          "columns_total": 1154
         },
         {
-          "leak_rate": 0.0,
-          "reuse_rate": 86.67,
-          "leaked": 0,
-          "reused": 104,
-          "total": 120
+          "leak_rate": 2.5,
+          "reuse_rate": 89.17,
+          "leaked": 3,
+          "reused": 107,
+          "total": 120,
+          "columns_kept": 1059,
+          "columns_total": 1178
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 75.83,
           "leaked": 0,
           "reused": 91,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1093,
+          "columns_total": 1203
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 78.33,
           "leaked": 0,
           "reused": 94,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1121,
+          "columns_total": 1234
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1009,
+          "columns_total": 1135
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 74.17,
           "leaked": 0,
           "reused": 89,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1121,
+          "columns_total": 1259
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1061,
+          "columns_total": 1187
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 72.5,
           "leaked": 0,
           "reused": 87,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1080,
+          "columns_total": 1209
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 84.17,
           "leaked": 0,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1040,
+          "columns_total": 1154
         },
         {
-          "leak_rate": 0.0,
+          "leak_rate": 2.5,
           "reuse_rate": 88.33,
-          "leaked": 0,
+          "leaked": 3,
           "reused": 106,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1053,
+          "columns_total": 1169
         }
       ]
     },
     "0.95": {
       "completeness": 0.95,
+      "method": "independent",
+      "observed_kept_fraction": 0.9476,
       "leak_mean": 0.0,
       "leak_sd": 0.0,
       "reuse_mean": 81.56,
@@ -1766,215 +2264,277 @@
           "reuse_rate": 79.17,
           "leaked": 0,
           "reused": 95,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1145,
+          "columns_total": 1198
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1142,
+          "columns_total": 1208
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 84.17,
           "leaked": 0,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1085,
+          "columns_total": 1152
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1139,
+          "columns_total": 1196
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.83,
           "leaked": 0,
           "reused": 103,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1065,
+          "columns_total": 1128
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1079,
+          "columns_total": 1135
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1126,
+          "columns_total": 1185
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1116,
+          "columns_total": 1176
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.83,
           "leaked": 0,
           "reused": 97,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1128,
+          "columns_total": 1197
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 71.67,
           "leaked": 0,
           "reused": 86,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1178,
+          "columns_total": 1246
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 90.83,
           "leaked": 0,
           "reused": 109,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1077,
+          "columns_total": 1126
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 78.33,
           "leaked": 0,
           "reused": 94,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1180,
+          "columns_total": 1239
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1091,
+          "columns_total": 1154
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1116,
+          "columns_total": 1172
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 88.33,
           "leaked": 0,
           "reused": 106,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1128,
+          "columns_total": 1193
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1143,
+          "columns_total": 1210
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 74.17,
           "leaked": 0,
           "reused": 89,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1149,
+          "columns_total": 1221
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1157,
+          "columns_total": 1226
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.83,
           "leaked": 0,
           "reused": 103,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1068,
+          "columns_total": 1127
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1110,
+          "columns_total": 1166
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 79.17,
           "leaked": 0,
           "reused": 95,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1102,
+          "columns_total": 1154
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1114,
+          "columns_total": 1178
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 75.83,
           "leaked": 0,
           "reused": 91,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1147,
+          "columns_total": 1203
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 78.33,
           "leaked": 0,
           "reused": 94,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1172,
+          "columns_total": 1234
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1075,
+          "columns_total": 1135
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 74.17,
           "leaked": 0,
           "reused": 89,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1188,
+          "columns_total": 1259
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1127,
+          "columns_total": 1187
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 72.5,
           "leaked": 0,
           "reused": 87,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1137,
+          "columns_total": 1209
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 84.17,
           "leaked": 0,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1088,
+          "columns_total": 1154
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 88.33,
           "leaked": 0,
           "reused": 106,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1102,
+          "columns_total": 1169
         }
       ]
     },
     "1.0": {
       "completeness": 1.0,
+      "method": "independent",
+      "observed_kept_fraction": 1.0,
       "leak_mean": 0.0,
       "leak_sd": 0.0,
       "reuse_mean": 81.56,
@@ -1985,210 +2545,270 @@
           "reuse_rate": 79.17,
           "leaked": 0,
           "reused": 95,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1198,
+          "columns_total": 1198
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1208,
+          "columns_total": 1208
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 84.17,
           "leaked": 0,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1152,
+          "columns_total": 1152
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1196,
+          "columns_total": 1196
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.83,
           "leaked": 0,
           "reused": 103,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1128,
+          "columns_total": 1128
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1135,
+          "columns_total": 1135
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1185,
+          "columns_total": 1185
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1176,
+          "columns_total": 1176
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.83,
           "leaked": 0,
           "reused": 97,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1197,
+          "columns_total": 1197
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 71.67,
           "leaked": 0,
           "reused": 86,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1246,
+          "columns_total": 1246
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 90.83,
           "leaked": 0,
           "reused": 109,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1126,
+          "columns_total": 1126
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 78.33,
           "leaked": 0,
           "reused": 94,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1239,
+          "columns_total": 1239
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1154,
+          "columns_total": 1154
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1172,
+          "columns_total": 1172
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 88.33,
           "leaked": 0,
           "reused": 106,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1193,
+          "columns_total": 1193
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1210,
+          "columns_total": 1210
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 74.17,
           "leaked": 0,
           "reused": 89,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1221,
+          "columns_total": 1221
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 80.0,
           "leaked": 0,
           "reused": 96,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1226,
+          "columns_total": 1226
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 85.83,
           "leaked": 0,
           "reused": 103,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1127,
+          "columns_total": 1127
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 83.33,
           "leaked": 0,
           "reused": 100,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1166,
+          "columns_total": 1166
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 79.17,
           "leaked": 0,
           "reused": 95,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1154,
+          "columns_total": 1154
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 86.67,
           "leaked": 0,
           "reused": 104,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1178,
+          "columns_total": 1178
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 75.83,
           "leaked": 0,
           "reused": 91,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1203,
+          "columns_total": 1203
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 78.33,
           "leaked": 0,
           "reused": 94,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1234,
+          "columns_total": 1234
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1135,
+          "columns_total": 1135
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 74.17,
           "leaked": 0,
           "reused": 89,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1259,
+          "columns_total": 1259
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 82.5,
           "leaked": 0,
           "reused": 99,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1187,
+          "columns_total": 1187
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 72.5,
           "leaked": 0,
           "reused": 87,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1209,
+          "columns_total": 1209
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 84.17,
           "leaked": 0,
           "reused": 101,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1154,
+          "columns_total": 1154
         },
         {
           "leak_rate": 0.0,
           "reuse_rate": 88.33,
           "leaked": 0,
           "reused": 106,
-          "total": 120
+          "total": 120,
+          "columns_kept": 1169,
+          "columns_total": 1169
         }
       ]
     }
