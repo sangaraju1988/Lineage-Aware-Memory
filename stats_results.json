@@ -65,8 +65,8 @@
   },
   "degradation": {
     "synthetic_0.5_vs_1.0": {
-      "mean_c=0.5": 16.2773,
-      "sd_c=0.5": 3.3042,
+      "mean_c=0.5": 15.639,
+      "sd_c=0.5": 3.2172,
       "mean_c=1.0": 0.0,
       "sd_c=1.0": 0.0,
       "n_seeds": 30,
@@ -74,63 +74,31 @@
       "p_two_sided": 0.0,
       "p_one_sided": 0.0,
       "bootstrap_diff": {
-        "observed_diff": 16.2773,
-        "ci_lo": 15.082,
-        "ci_hi": 17.4443,
+        "observed_diff": 15.639,
+        "ci_lo": 14.4727,
+        "ci_hi": 16.778,
         "p_bootstrap": 0.0
       }
     },
     "synthetic_0.75_vs_1.0": {
-      "mean_c=0.75": 0.0,
-      "sd_c=0.75": 0.0,
+      "mean_c=0.75": 12.5833,
+      "sd_c=0.75": 4.1237,
       "mean_c=1.0": 0.0,
       "sd_c=1.0": 0.0,
       "n_seeds": 30,
-      "mann_whitney_U": 450.0,
-      "p_two_sided": 1.0,
-      "p_one_sided": 1.0,
+      "mann_whitney_U": 900.0,
+      "p_two_sided": 0.0,
+      "p_one_sided": 0.0,
       "bootstrap_diff": {
-        "observed_diff": 0.0,
-        "ci_lo": 0.0,
-        "ci_hi": 0.0,
-        "p_bootstrap": 1.0
+        "observed_diff": 12.5833,
+        "ci_lo": 11.0837,
+        "ci_hi": 14.0267,
+        "p_bootstrap": 0.0
       }
     },
     "synthetic_0.9_vs_1.0": {
-      "mean_c=0.9": 0.0,
-      "sd_c=0.9": 0.0,
-      "mean_c=1.0": 0.0,
-      "sd_c=1.0": 0.0,
-      "n_seeds": 30,
-      "mann_whitney_U": 450.0,
-      "p_two_sided": 1.0,
-      "p_one_sided": 1.0,
-      "bootstrap_diff": {
-        "observed_diff": 0.0,
-        "ci_lo": 0.0,
-        "ci_hi": 0.0,
-        "p_bootstrap": 1.0
-      }
-    },
-    "synthetic_0.95_vs_1.0": {
-      "mean_c=0.95": 0.0,
-      "sd_c=0.95": 0.0,
-      "mean_c=1.0": 0.0,
-      "sd_c=1.0": 0.0,
-      "n_seeds": 30,
-      "mann_whitney_U": 450.0,
-      "p_two_sided": 1.0,
-      "p_one_sided": 1.0,
-      "bootstrap_diff": {
-        "observed_diff": 0.0,
-        "ci_lo": 0.0,
-        "ci_hi": 0.0,
-        "p_bootstrap": 1.0
-      }
-    },
-    "tpch_0.5_vs_1.0": {
-      "mean_c=0.5": 10.2787,
-      "sd_c=0.5": 4.6522,
+      "mean_c=0.9": 9.6113,
+      "sd_c=0.9": 4.4289,
       "mean_c=1.0": 0.0,
       "sd_c=1.0": 0.0,
       "n_seeds": 30,
@@ -138,42 +106,74 @@
       "p_two_sided": 0.0,
       "p_one_sided": 0.0,
       "bootstrap_diff": {
-        "observed_diff": 10.2787,
-        "ci_lo": 8.6117,
-        "ci_hi": 12.0007,
+        "observed_diff": 9.6113,
+        "ci_lo": 7.973,
+        "ci_hi": 11.1943,
+        "p_bootstrap": 0.0
+      }
+    },
+    "synthetic_0.95_vs_1.0": {
+      "mean_c=0.95": 6.7777,
+      "sd_c=0.95": 4.5881,
+      "mean_c=1.0": 0.0,
+      "sd_c=1.0": 0.0,
+      "n_seeds": 30,
+      "mann_whitney_U": 840.0,
+      "p_two_sided": 0.0,
+      "p_one_sided": 0.0,
+      "bootstrap_diff": {
+        "observed_diff": 6.7777,
+        "ci_lo": 5.166,
+        "ci_hi": 8.4167,
+        "p_bootstrap": 0.0
+      }
+    },
+    "tpch_0.5_vs_1.0": {
+      "mean_c=0.5": 13.083,
+      "sd_c=0.5": 4.1678,
+      "mean_c=1.0": 0.0,
+      "sd_c=1.0": 0.0,
+      "n_seeds": 30,
+      "mann_whitney_U": 900.0,
+      "p_two_sided": 0.0,
+      "p_one_sided": 0.0,
+      "bootstrap_diff": {
+        "observed_diff": 13.083,
+        "ci_lo": 11.5833,
+        "ci_hi": 14.5833,
         "p_bootstrap": 0.0
       }
     },
     "tpch_0.75_vs_1.0": {
-      "mean_c=0.75": 0.8613,
-      "sd_c=0.75": 1.0869,
+      "mean_c=0.75": 4.3613,
+      "sd_c=0.75": 4.5832,
       "mean_c=1.0": 0.0,
       "sd_c=1.0": 0.0,
       "n_seeds": 30,
-      "mann_whitney_U": 690.0,
-      "p_two_sided": 5e-06,
-      "p_one_sided": 3e-06,
+      "mann_whitney_U": 825.0,
+      "p_two_sided": 0.0,
+      "p_one_sided": 0.0,
       "bootstrap_diff": {
-        "observed_diff": 0.8613,
-        "ci_lo": 0.5003,
-        "ci_hi": 1.278,
+        "observed_diff": 4.3613,
+        "ci_lo": 2.806,
+        "ci_hi": 6.0563,
         "p_bootstrap": 0.0
       }
     },
     "tpch_0.9_vs_1.0": {
-      "mean_c=0.9": 0.0,
-      "sd_c=0.9": 0.0,
+      "mean_c=0.9": 0.1667,
+      "sd_c=0.9": 0.6236,
       "mean_c=1.0": 0.0,
       "sd_c=1.0": 0.0,
       "n_seeds": 30,
-      "mann_whitney_U": 450.0,
-      "p_two_sided": 1.0,
-      "p_one_sided": 1.0,
+      "mann_whitney_U": 480.0,
+      "p_two_sided": 0.160742,
+      "p_one_sided": 0.080371,
       "bootstrap_diff": {
-        "observed_diff": 0.0,
+        "observed_diff": 0.1667,
         "ci_lo": 0.0,
-        "ci_hi": 0.0,
-        "p_bootstrap": 1.0
+        "ci_hi": 0.4167,
+        "p_bootstrap": 0.1273
       }
     },
     "tpch_0.95_vs_1.0": {

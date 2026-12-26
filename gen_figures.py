@@ -285,7 +285,7 @@ if _os.path.exists(_deg_path):
                 linewidth=2, markersize=7, label=label, zorder=3)
         ax.fill_between(
             completeness_levels,
-            [m - s for m, s in zip(means, sds)],
+            [max(0.0, m - s) for m, s in zip(means, sds)],  # a leak rate cannot be negative
             [m + s for m, s in zip(means, sds)],
             color=color, alpha=0.15,
         )

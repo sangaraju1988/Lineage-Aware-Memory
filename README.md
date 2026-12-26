@@ -40,13 +40,15 @@ Lineage-Aware-Memory/
 ├── tpch_results.json           # TPC-H experiment: per-seed raw data + summary
 ├── fuzzy_results.json          # Original 10-pair fuzzy detection results
 ├── fuzzy_results_extended.json # Extended 43-pair fuzzy study with bootstrap CI
-├── degradation_results.json    # Completeness sweep: leak rate vs. reporting fraction
+├── degradation_results.json    # Completeness sweep: leak rate vs. reporting fraction (corrected)
+├── degradation_results_published.json # Same sweep as printed in the IEEE Access paper (per-step rounding)
 ├── benchmark_results.json      # Runtime measurements in µs across operation types
 ├── stats_results.json          # Bootstrap CI + Mann-Whitney p-values
 ├── adversarial_lineage_experiment.py  # Exp. 7: materialization-boundary leak + closure fix
 ├── adversarial_lineage_results.json   # Exp. 7 output
 ├── storage_overhead_measurement.py    # Empirical check of the paper's 4-8x storage estimate
 ├── storage_overhead_results.json      # Measurement output
+├── test_degradation_experiment.py     # Checks that every level < 1.0 drops columns; 0 leaks at 1.0
 ├── test_package_conformance.py        # Root modules vs. amu-governance package, 30-seed check
 ├── RESULTS.md                  # Honest assessment of what the results do/don't show
 │
@@ -59,7 +61,7 @@ Lineage-Aware-Memory/
 │   ├── fig2_architecture.png/.pdf      # AMU architecture diagram
 │   ├── fig3_tradeoff.png/.pdf          # Governance/efficiency scatter
 │   ├── fig4_tpch_comparison.png/.pdf   # TPC-H vs synthetic comparison
-│   └── fig5_degradation.png/.pdf       # Leak rate vs. lineage completeness
+│   └── fig5_degradation.png/.pdf       # Leak rate vs. lineage completeness (corrected)
 │
 └── extension_paper/             # Follow-on paper: new experiments, not in the
                                   # published IEEE Access paper — see below and
@@ -134,7 +136,11 @@ python fuzzy_experiment.py
 # 4. Lineage-completeness degradation sweep
 #    Tests what happens when agents under-report their derivation columns
 #    Completeness levels: 0.5, 0.75, 0.9, 0.95, 1.0 × 30 seeds × 2 schemas
+#    Produces degradation_results.json
 python degradation_experiment.py
+#    Optional: the paper's original Experiment 3 numbers (see the correction
+#    under Key Results). Produces degradation_results_published.json
+python degradation_experiment.py --method per-step-rounding
 
 # 5. Runtime benchmark (2000 iterations per configuration)
 #    Measures sensitivity-tag derivation, definition-hash, retrieve (n=1–50),
@@ -145,7 +151,7 @@ python benchmark_runtime.py
 #    Bootstrap 95% CI + Mann-Whitney U on all naive-vs-lineage-aware comparisons
 python stats_analysis.py
 
-# 7. Regenerate all paper figures (including new Figure 5: degradation)
+# 7. Regenerate all paper figures (Figure 5 is the corrected version)
 python gen_figures.py
 
 # 8. Agent demo — end-to-end walkthrough with a real SQLite database
@@ -202,20 +208,52 @@ alone, with lineage that never names `income`. Full writeup in
 Logic-operator changes (AND→OR) with identical column sets are true semantic conflicts that D3 misses entirely.
 D1 catches all 8 LO cases; D2 catches 3/8. A production deployment needs D3 + filter-logic check.
 
-### Lineage-Completeness Degradation (New — `degradation_experiment.py`)
+### Lineage-Completeness Degradation (`degradation_experiment.py`)
+
+Each lineage column is reported independently with probability = completeness.
 
 | Schema | Completeness | Leak Rate (mean ± sd) | vs. full lineage |
 |---|---|---|---|
-| Synthetic | 0.50 | 16.3% ± 3.3% | p < 0.001* |
-| Synthetic | 0.75 | 0.0% ± 0.0% | not sig. |
+| Synthetic | 0.50 | 15.6% ± 3.2% | p < 0.001* |
+| Synthetic | 0.75 | 12.6% ± 4.1% | p < 0.001* |
+| Synthetic | 0.90 | 9.6% ± 4.4% | p < 0.001* |
+| Synthetic | 0.95 | 6.8% ± 4.6% | p < 0.001* |
 | Synthetic | 1.00 | **0.0% ± 0.0%** | baseline |
-| TPC-H | 0.50 | 10.3% ± 4.7% | p < 0.001* |
-| TPC-H | 0.75 | 0.9% ± 1.1% | p < 0.001* |
+| TPC-H | 0.50 | 13.1% ± 4.2% | p < 0.001* |
+| TPC-H | 0.75 | 4.4% ± 4.6% | p < 0.001* |
+| TPC-H | 0.90 | 0.2% ± 0.6% | not sig. (p = 0.16) |
+| TPC-H | 0.95 | 0.0% ± 0.0% | not sig. (p = 1.00) |
 | TPC-H | 1.00 | **0.0% ± 0.0%** | baseline |
 
-At completeness=0.50, incomplete lineage reporting causes ~10–16% leak rate — matching
-the naive baseline. TPC-H is more sensitive (sensitive columns spread across more join steps).
-The safety guarantee requires completeness=1.0 (Assumption 1 in the paper).
+30 seeds per row; two-sided Mann-Whitney U against completeness=1.00.
+
+> **Correction (December 2026).** These results replace Experiment 3
+> (lineage-completeness degradation) in the IEEE Access paper. The paper's version kept
+> `max(1, round(n × completeness))` columns per lineage step. Steps have only
+> 2–4 columns, so its 0.90 and 0.95 points dropped no columns at all and simply
+> repeated the 1.00 result. Its 0.75 point never dropped a column from a
+> two-column step, so on the synthetic schema it dropped 12% of columns instead
+> of the intended 25%, and never the sensitive one.
+>
+> **90% completeness is NOT a safe target.** On the synthetic schema, leakage
+> is still 9.6% at 0.90 and 6.8% at 0.95. Zero leakage is only guaranteed with
+> complete lineage (completeness = 1.00).
+>
+> Theorem 1, which assumes complete lineage, and the paper's other experiments
+> are unaffected. The published numbers are kept in
+> `degradation_results_published.json` and can be reproduced with
+> `--method per-step-rounding`.
+>
+> Thanks to Thomas Connally, who found and reported the problem in
+> [Perseus-Computing-LLC/kibisis#67](https://github.com/Perseus-Computing-LLC/kibisis/issues/67).
+
+At completeness=0.50, leakage reaches 15.6% on the synthetic schema and 13.1% on TPC-H,
+against naive baselines of 18.8% and 25.5%. The synthetic schema is the more sensitive of
+the two: each of its sensitive lineages contains a single sensitive column (`income`), so
+losing that one column is enough to pass the gate. Sensitive TPC-H lineages contain two or
+more, and the gate still blocks if any restricted column is reported. That redundancy lowers
+the risk but does not remove it: the 0.0% at TPC-H 0.95 is what 30 seeds happened to show,
+not a guarantee. The safety guarantee requires completeness=1.0 (Assumption 1 in the paper).
 
 ### Runtime Benchmarks (New — `benchmark_runtime.py`, 2000 iterations)
 
@@ -273,7 +311,8 @@ This repository holds the code, data, and reproducible experiments behind
 the paper — not the manuscript itself. Read the published version via the
 links at the top of this README (open access on IEEE Access / IEEE
 Xplore). `figures/` contains the exact result figures the code here
-produces (regenerate with `python gen_figures.py`); `Lineage-Aware-Memory-paper/`
+produces (regenerate with `python gen_figures.py`). Figure 5 is the corrected
+version and differs from the one printed in the paper. `Lineage-Aware-Memory-paper/`
 was previously tracked here but has been removed in favor of keeping this
 repo focused on runnable code and reproducible results.
 
